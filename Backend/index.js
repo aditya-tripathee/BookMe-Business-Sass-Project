@@ -12,9 +12,11 @@ app.get("/",(req,res)=>{
 });
 
 // db 
-await connectDB();
 
 // server 
 app.listen(PORT, ()=>{
     console.log("Server is running on PORT",PORT);
 });
+
+// db 
+await connectDB();
